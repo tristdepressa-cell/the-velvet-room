@@ -42,11 +42,6 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    .font-editorial {
-      font-family: 'Bodoni Moda', Georgia, serif;
-    }
-
-    /* Faixa Superior Discreta */
     .top-wire {
       background-color: var(--dark-surface);
       color: #F7F5F0;
@@ -71,7 +66,6 @@
       flex-shrink: 0;
     }
 
-    /* Masthead Estilo Revista */
     .masthead {
       background-color: var(--surface);
       border-bottom: 1px solid var(--border);
@@ -107,7 +101,6 @@
       color: var(--accent);
     }
 
-    /* Barra de Navegação Fixa com Blur */
     .sticky-nav {
       position: sticky;
       top: 0;
@@ -155,14 +148,12 @@
       border-color: var(--text-main);
     }
 
-    /* Container Editorial */
     .container {
       max-width: 1180px;
       margin: 0 auto;
       padding: 44px 20px 76px;
     }
 
-    /* Capa Assimétrica de Destaque */
     .hero-editorial {
       display: grid;
       grid-template-columns: 1.15fr 0.85fr;
@@ -257,7 +248,6 @@
       gap: 10px;
     }
 
-    /* Cabeçalho de Seção com Linha Fina */
     .section-rule {
       display: flex;
       align-items: baseline;
@@ -283,7 +273,6 @@
       color: var(--text-muted);
     }
 
-    /* Bento Grid Assimétrico (7 / 5 Colunas no Desktop) */
     .bento-grid {
       display: grid;
       grid-template-columns: repeat(12, 1fr);
@@ -330,7 +319,6 @@
       display: block;
     }
 
-    /* Placa Editorial Minimalista Quando Não Há Foto */
     .editorial-plate {
       width: 100%;
       height: 100%;
@@ -417,7 +405,6 @@
       color: var(--text-main);
     }
 
-    /* Seção Escura de Bastidores (Insider Tea & Blind Items) */
     .insider-band {
       margin-top: 64px;
       background-color: var(--dark-surface);
@@ -493,7 +480,6 @@
       border-top: 1px solid var(--border-dark);
     }
 
-    /* Modal de Leitura Editorial */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -635,7 +621,6 @@
       color: var(--text-muted);
     }
 
-    /* Rodapé Editorial */
     footer {
       background: var(--surface);
       border-top: 1px solid var(--border);
@@ -712,16 +697,15 @@
 
   <nav class="sticky-nav" id="categoryNav" aria-label="Categorias">
     <div class="nav-inner">
-      <button class="nav-btn active" data-filter="all">Tudo</button>
-      <button class="nav-btn" data-filter="exclusivo">Exclusivo</button>
-      <button class="nav-btn" data-filter="moda">Moda & Campanhas</button>
-      <button class="nav-btn" data-filter="redes">Redes & Fãs</button>
-      <button class="nav-btn" data-filter="bastidores">Bastidores</button>
+      <button type="button" class="nav-btn active" data-filter="all">Tudo</button>
+      <button type="button" class="nav-btn" data-filter="exclusivo">Exclusivo</button>
+      <button type="button" class="nav-btn" data-filter="moda">Moda & Campanhas</button>
+      <button type="button" class="nav-btn" data-filter="redes">Redes & Fãs</button>
+      <button type="button" class="nav-btn" data-filter="bastidores">Bastidores</button>
     </div>
   </nav>
 
   <main class="container">
-    <!-- Capa Principal -->
     <article class="hero-editorial" onclick="openArticle('noivado')">
       <div class="hero-media">
         <img src="tristan-pb.jpg" alt="Tristan Hawthorne em retrato editorial monocromático" />
@@ -750,9 +734,7 @@
       <span class="section-note">Toque em qualquer card para ler na íntegra</span>
     </div>
 
-    <!-- Bento Grid Assimétrico -->
     <section class="bento-grid" id="newsGrid">
-      <!-- Card 1 (7 Colunas): Campanha Valerie -->
       <article class="story-card span-7" data-category="moda" onclick="openArticle('campanha')">
         <div class="story-media">
           <img src="valerie-natal-2.jpg" alt="Valerie Milinković-Madec na campanha festiva I.AM.GIA x GUESS" />
@@ -768,7 +750,6 @@
         </div>
       </article>
 
-      <!-- Card 2 (5 Colunas): Vazamento de fotos do filho -->
       <article class="story-card span-5" data-category="exclusivo" onclick="openArticle('vazamento')">
         <div class="story-media">
           <div class="editorial-plate">
@@ -791,7 +772,6 @@
         </div>
       </article>
 
-      <!-- Card 3 (5 Colunas): Edits dos Fãs (Foto atualizada para edits-casal.jpg) -->
       <article class="story-card span-5" data-category="redes" onclick="openArticle('edits')">
         <div class="story-media">
           <img src="edits-casal.jpg" alt="Edits de Tristan Hawthorne e Valerie Milinković-Madec nas redes sociais" />
@@ -807,7 +787,6 @@
         </div>
       </article>
 
-      <!-- Card 4 (7 Colunas): Narrativa Bastidores na Europa -->
       <article class="story-card span-7" data-category="bastidores" onclick="openArticle('croacia')">
         <div class="story-media">
           <div class="editorial-plate alabaster">
@@ -831,7 +810,6 @@
       </article>
     </section>
 
-    <!-- Seção Escura: Insider Tea & Blind Items -->
     <section class="insider-band" id="insiderSection">
       <div class="insider-header">
         <h2>Insider Tea & Radar de Bastidores</h2>
@@ -870,12 +848,11 @@
     <p class="footer-copy">Entretenimento, Moda e Bastidores. Publicação ficcional criada para universo narrativo.</p>
   </footer>
 
-  <!-- Modal de Leitura Completa -->
   <div class="modal-backdrop" id="articleModal" onclick="closeModalOnBg(event)">
     <div class="modal-sheet">
       <div class="modal-bar">
         <span class="kicker" id="modalCategory" style="margin:0;">Categoria</span>
-        <button class="modal-close-btn" onclick="closeModal()">Fechar ✕</button>
+        <button type="button" class="modal-close-btn" onclick="closeModal()">Fechar ✕</button>
       </div>
       <div class="modal-article-wrap" id="modalContent"></div>
     </div>
@@ -1020,6 +997,12 @@
         closeModal();
       }
     }
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        closeModal();
+      }
+    });
 
     const filterBtns = document.querySelectorAll(".nav-btn");
     const cards = document.querySelectorAll(".story-card");
