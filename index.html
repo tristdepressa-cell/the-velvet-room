@@ -105,7 +105,7 @@
       position: sticky;
       top: 0;
       z-index: 90;
-      background: rgba(247, 245, 240, 0.88);
+      background: rgba(247, 245, 240, 0.92);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
@@ -160,18 +160,11 @@
       background: var(--surface);
       border: 1px solid var(--border);
       margin-bottom: 54px;
-      cursor: pointer;
-      transition: border-color 0.25s ease, transform 0.25s ease;
-    }
-
-    .hero-editorial:hover {
-      border-color: #B8B2A8;
-      transform: translateY(-2px);
     }
 
     .hero-media {
       position: relative;
-      min-height: 460px;
+      min-height: 440px;
       background: #EAE5DC;
       border-right: 1px solid var(--border);
       overflow: hidden;
@@ -186,7 +179,7 @@
     }
 
     .hero-copy {
-      padding: 44px 38px;
+      padding: 40px 34px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -202,24 +195,24 @@
       color: var(--accent);
       background: var(--accent-soft);
       padding: 5px 11px;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .hero-headline {
       font-family: 'Bodoni Moda', Georgia, serif;
-      font-size: clamp(1.85rem, 3.4vw, 2.75rem);
+      font-size: clamp(1.8rem, 3.3vw, 2.65rem);
       font-weight: 700;
       line-height: 1.12;
       letter-spacing: -0.01em;
       color: var(--text-main);
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .hero-summary {
       font-size: 0.96rem;
       color: var(--text-muted);
       line-height: 1.7;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
 
     .meta-row {
@@ -232,27 +225,46 @@
       letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--text-muted);
-      padding-top: 18px;
+      padding-top: 16px;
       border-top: 1px solid var(--border);
+      margin-bottom: 18px;
     }
 
-    .cta-line {
-      margin-top: 22px;
-      font-size: 0.74rem;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--text-main);
+    .read-btn {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      justify-content: center;
+      gap: 8px;
+      background: var(--text-main);
+      color: #FFFFFF;
+      border: 1px solid var(--text-main);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 12px 18px;
+      cursor: pointer;
+      width: fit-content;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .read-btn:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .read-btn.compact {
+      padding: 9px 14px;
+      font-size: 0.68rem;
     }
 
     .section-rule {
       display: flex;
       align-items: baseline;
       justify-content: space-between;
-      gap: 16px;
+      flex-wrap: wrap;
+      gap: 12px;
       border-bottom: 1px solid var(--text-main);
       padding-bottom: 12px;
       margin-bottom: 30px;
@@ -285,8 +297,6 @@
       border: 1px solid var(--border);
       display: flex;
       flex-direction: column;
-      cursor: pointer;
-      transition: border-color 0.25s ease, transform 0.25s ease;
     }
 
     .story-card.span-7 {
@@ -297,14 +307,9 @@
       grid-column: span 5;
     }
 
-    .story-card:hover {
-      border-color: #B2ACA2;
-      transform: translateY(-2px);
-    }
-
     .story-media {
       width: 100%;
-      height: 310px;
+      height: 300px;
       background: #ECE8E0;
       border-bottom: 1px solid var(--border);
       overflow: hidden;
@@ -350,7 +355,7 @@
 
     .plate-quote {
       font-family: 'Bodoni Moda', Georgia, serif;
-      font-size: 1.45rem;
+      font-size: 1.4rem;
       font-weight: 700;
       line-height: 1.22;
       margin: 18px 0;
@@ -365,7 +370,7 @@
     }
 
     .story-body {
-      padding: 26px 26px 28px;
+      padding: 24px 24px 26px;
       display: flex;
       flex-direction: column;
       flex: 1;
@@ -373,18 +378,18 @@
 
     .story-title {
       font-family: 'Bodoni Moda', Georgia, serif;
-      font-size: 1.42rem;
+      font-size: 1.38rem;
       font-weight: 700;
       line-height: 1.2;
       color: var(--text-main);
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .story-excerpt {
       font-size: 0.9rem;
       color: var(--text-muted);
       line-height: 1.65;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
       flex: 1;
     }
 
@@ -392,6 +397,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 12px;
       font-size: 0.7rem;
       font-weight: 700;
       letter-spacing: 0.12em;
@@ -401,16 +407,12 @@
       border-top: 1px solid var(--border);
     }
 
-    .story-foot span:last-child {
-      color: var(--text-main);
-    }
-
     .insider-band {
       margin-top: 64px;
       background-color: var(--dark-surface);
       color: #F7F5F0;
       border: 1px solid var(--border-dark);
-      padding: 42px 32px;
+      padding: 40px 30px;
     }
 
     .insider-header {
@@ -421,7 +423,7 @@
       gap: 12px;
       padding-bottom: 16px;
       border-bottom: 1px solid var(--border-dark);
-      margin-bottom: 28px;
+      margin-bottom: 26px;
     }
 
     .insider-header h2 {
@@ -442,7 +444,7 @@
     .insider-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
+      gap: 22px;
     }
 
     .insider-card {
@@ -480,17 +482,29 @@
       border-top: 1px solid var(--border-dark);
     }
 
+    /* Leitor Inline (caso prefira ler direto na página) + Modal */
+    .inline-reader {
+      display: none;
+      margin-top: 44px;
+      background: var(--surface);
+      border: 2px solid var(--text-main);
+      padding: 28px 24px;
+    }
+
+    .inline-reader.active {
+      display: block;
+    }
+
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(17, 17, 17, 0.78);
-      backdrop-filter: blur(6px);
+      background: rgba(17, 17, 17, 0.8);
       display: none;
       align-items: flex-start;
       justify-content: center;
-      padding: 28px 16px;
+      padding: 24px 14px;
       overflow-y: auto;
-      z-index: 200;
+      z-index: 9999;
     }
 
     .modal-backdrop.open {
@@ -503,19 +517,13 @@
       width: 100%;
       border: 1px solid var(--border);
       overflow: hidden;
-      animation: sheetEnter 0.22s ease;
-    }
-
-    @keyframes sheetEnter {
-      from { opacity: 0; transform: translateY(12px); }
-      to { opacity: 1; transform: translateY(0); }
     }
 
     .modal-bar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 14px 22px;
+      padding: 14px 20px;
       background: var(--bg);
       border-bottom: 1px solid var(--border);
     }
@@ -529,39 +537,39 @@
       font-weight: 700;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      padding: 8px 14px;
+      padding: 9px 14px;
       cursor: pointer;
     }
 
-    .modal-article-wrap {
-      padding: 34px 30px 44px;
+    .article-body-pad {
+      padding: 30px 26px 40px;
     }
 
-    .modal-headline {
+    .article-full-title {
       font-family: 'Bodoni Moda', Georgia, serif;
-      font-size: clamp(1.7rem, 4vw, 2.45rem);
+      font-size: clamp(1.65rem, 4vw, 2.35rem);
       font-weight: 800;
       line-height: 1.14;
       color: var(--text-main);
-      margin: 12px 0 16px;
+      margin: 10px 0 14px;
     }
 
-    .modal-standfirst {
-      font-size: 1.02rem;
+    .article-standfirst {
+      font-size: 1rem;
       line-height: 1.65;
       color: var(--text-muted);
-      padding-bottom: 20px;
-      margin-bottom: 24px;
+      padding-bottom: 18px;
+      margin-bottom: 22px;
       border-bottom: 1px solid var(--border);
     }
 
-    .modal-feature-img {
+    .article-feature-img {
       width: 100%;
-      max-height: 520px;
+      max-height: 500px;
       object-fit: cover;
       object-position: center 16%;
       border: 1px solid var(--border);
-      margin-bottom: 24px;
+      margin-bottom: 22px;
       display: block;
     }
 
@@ -569,28 +577,28 @@
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 14px;
-      margin: 24px 0;
+      margin: 22px 0;
     }
 
     .campaign-grid img {
       width: 100%;
-      height: 340px;
+      height: 320px;
       object-fit: cover;
       object-position: top center;
       border: 1px solid var(--border);
       display: block;
     }
 
-    .modal-prose p {
+    .article-prose p {
       font-size: 0.98rem;
       line-height: 1.75;
       color: #1D1D1D;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .reader-notes {
-      margin-top: 34px;
-      padding-top: 24px;
+      margin-top: 30px;
+      padding-top: 22px;
       border-top: 1px solid var(--text-main);
     }
 
@@ -599,13 +607,13 @@
       font-weight: 700;
       letter-spacing: 0.16em;
       text-transform: uppercase;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
     .reader-comment {
       background: var(--bg);
       border: 1px solid var(--border);
-      padding: 14px 16px;
+      padding: 12px 14px;
       margin-bottom: 10px;
     }
 
@@ -640,7 +648,6 @@
     .footer-copy {
       font-size: 0.76rem;
       color: var(--text-muted);
-      letter-spacing: 0.04em;
     }
 
     @media (max-width: 900px) {
@@ -648,12 +655,12 @@
         grid-template-columns: 1fr;
       }
       .hero-media {
-        min-height: 320px;
+        min-height: 300px;
         border-right: none;
         border-bottom: 1px solid var(--border);
       }
       .hero-copy {
-        padding: 28px 22px;
+        padding: 26px 20px;
       }
       .story-card,
       .story-card.span-7,
@@ -667,16 +674,16 @@
 
     @media (max-width: 600px) {
       .story-media {
-        height: 260px;
+        height: 250px;
       }
-      .modal-article-wrap {
-        padding: 24px 18px 34px;
+      .article-body-pad {
+        padding: 22px 16px 32px;
       }
       .campaign-grid {
         grid-template-columns: 1fr;
       }
       .campaign-grid img {
-        height: 300px;
+        height: 280px;
       }
     }
   </style>
@@ -706,7 +713,8 @@
   </nav>
 
   <main class="container">
-    <article class="hero-editorial" onclick="openArticle('noivado')">
+    <!-- Capa Principal -->
+    <article class="hero-editorial">
       <div class="hero-media">
         <img src="tristan-pb.jpg" alt="Tristan Hawthorne em retrato editorial monocromático" />
       </div>
@@ -724,18 +732,20 @@
             <span>/</span>
             <span>4 Min Leitura</span>
           </div>
-          <div class="cta-line">Ler reportagem completa →</div>
+          <button type="button" class="read-btn open-article-btn" data-article="noivado">Ler reportagem completa →</button>
         </div>
       </div>
     </article>
 
     <div class="section-rule">
       <h2>Últimas Notas & Reportagens</h2>
-      <span class="section-note">Toque em qualquer card para ler na íntegra</span>
+      <span class="section-note">Toque no botão de leitura em qualquer matéria</span>
     </div>
 
+    <!-- Bento Grid Assimétrico -->
     <section class="bento-grid" id="newsGrid">
-      <article class="story-card span-7" data-category="moda" onclick="openArticle('campanha')">
+      <!-- Card 1: Campanha Valerie -->
+      <article class="story-card span-7" data-category="moda">
         <div class="story-media">
           <img src="valerie-natal-2.jpg" alt="Valerie Milinković-Madec na campanha festiva I.AM.GIA x GUESS" />
         </div>
@@ -745,12 +755,13 @@
           <p class="story-excerpt">Cenografia teatral, laços vermelhos e silhuetas marcantes definem o drop de Natal mais comentado da temporada.</p>
           <div class="story-foot">
             <span>Moda • Hoje</span>
-            <span>Abrir matéria →</span>
+            <button type="button" class="read-btn compact open-article-btn" data-article="campanha">Ler matéria →</button>
           </div>
         </div>
       </article>
 
-      <article class="story-card span-5" data-category="exclusivo" onclick="openArticle('vazamento')">
+      <!-- Card 2: Vazamento de fotos do filho -->
+      <article class="story-card span-5" data-category="exclusivo">
         <div class="story-media">
           <div class="editorial-plate">
             <div class="plate-top">
@@ -767,14 +778,15 @@
           <p class="story-excerpt">Cliques feitos em um terminal europeu chamaram atenção pela discrição da família e pela postura protetora do ator.</p>
           <div class="story-foot">
             <span>Flagra • Ontem</span>
-            <span>Abrir matéria →</span>
+            <button type="button" class="read-btn compact open-article-btn" data-article="vazamento">Ler matéria →</button>
           </div>
         </div>
       </article>
 
-      <article class="story-card span-5" data-category="redes" onclick="openArticle('edits')">
+      <!-- Card 3: Edits / Casal (Foto: casal-edits.jpg) -->
+      <article class="story-card span-5" data-category="redes">
         <div class="story-media">
-          <img src="edits-casal.jpg" alt="Edits de Tristan Hawthorne e Valerie Milinković-Madec nas redes sociais" />
+          <img src="casal-edits.jpg" alt="Tristan Hawthorne e Valerie Milinković-Madec nas redes sociais" />
         </div>
         <div class="story-body">
           <span class="kicker">Redes & Fãs</span>
@@ -782,12 +794,13 @@
           <p class="story-excerpt">Montagens com cenas de cinema e editoriais de moda dominam as timelines desde a confirmação do noivado.</p>
           <div class="story-foot">
             <span>Cultura Pop • Há 2 Dias</span>
-            <span>Abrir matéria →</span>
+            <button type="button" class="read-btn compact open-article-btn" data-article="edits">Ler matéria →</button>
           </div>
         </div>
       </article>
 
-      <article class="story-card span-7" data-category="bastidores" onclick="openArticle('croacia')">
+      <!-- Card 4: Narrativa Bastidores na Europa -->
+      <article class="story-card span-7" data-category="bastidores">
         <div class="story-media">
           <div class="editorial-plate alabaster">
             <div class="plate-top">
@@ -804,12 +817,22 @@
           <p class="story-excerpt">Fontes de agências apontam preferência por projetos de cronograma enxuto para manter base estável na Europa.</p>
           <div class="story-foot">
             <span>Cinema • Há 3 Dias</span>
-            <span>Abrir matéria →</span>
+            <button type="button" class="read-btn compact open-article-btn" data-article="croacia">Ler matéria →</button>
           </div>
         </div>
       </article>
     </section>
 
+    <!-- Leitor na própria página (fallback garantido) -->
+    <section class="inline-reader" id="inlineReader" aria-live="polite">
+      <div class="modal-bar" style="margin: -28px -24px 22px;">
+        <span class="kicker" id="inlineCategory" style="margin:0;">Matéria</span>
+        <button type="button" class="modal-close-btn" id="closeInlineBtn">Fechar leitura ✕</button>
+      </div>
+      <div id="inlineContent"></div>
+    </section>
+
+    <!-- Seção Escura: Insider Tea & Blind Items -->
     <section class="insider-band" id="insiderSection">
       <div class="insider-header">
         <h2>Insider Tea & Radar de Bastidores</h2>
@@ -848,180 +871,232 @@
     <p class="footer-copy">Entretenimento, Moda e Bastidores. Publicação ficcional criada para universo narrativo.</p>
   </footer>
 
-  <div class="modal-backdrop" id="articleModal" onclick="closeModalOnBg(event)">
+  <!-- Modal de Leitura Completa -->
+  <div class="modal-backdrop" id="articleModal" role="dialog" aria-modal="true" aria-labelledby="modalHeadline">
     <div class="modal-sheet">
       <div class="modal-bar">
         <span class="kicker" id="modalCategory" style="margin:0;">Categoria</span>
-        <button type="button" class="modal-close-btn" onclick="closeModal()">Fechar ✕</button>
+        <button type="button" class="modal-close-btn" id="closeModalBtn">Fechar ✕</button>
       </div>
-      <div class="modal-article-wrap" id="modalContent"></div>
+      <div class="article-body-pad" id="modalContent"></div>
     </div>
   </div>
 
   <script>
-    const articles = {
-      noivado: {
-        category: "Exclusivo • Capa",
-        title: "Aliança discreta e mudança de rota: os bastidores reais do noivado de Tristan Hawthorne e Valerie Milinković-Madec",
-        standfirst: "Sem comunicado ensaiado de assessoria e longe do circuito tradicional de Beverly Hills, o ator e a modelo oficializaram o compromisso em clima reservado.",
-        image: "tristan-pb.jpg",
-        body: [
-          "Quem acompanha a trajetória de Tristan Hawthorne sabe que o ator sempre tratou a própria intimidade como território inegociável. Ainda assim, a confirmação do noivado com a modelo Valerie Milinković-Madec pegou até veteranos da imprensa de entretenimento de surpresa pela discrição.",
-          "Segundo fontes ligadas ao círculo íntimo do casal, o pedido ocorreu durante uma passagem tranquila pelo norte da Itália, longe de eventos patrocinados ou fotógrafos credenciados. Pessoas próximas descrevem o momento como íntimo e planejado nos mínimos detalhes.",
-          "Nos bastidores da indústria, comenta-se que o relacionamento reorganizou as prioridades de Tristan. Antes associado a sequências intensas de filmagens longe de casa, o ator agora equilibra escolhas de elenco com a rotina ao lado de Valerie e do filho, Charles."
-        ],
-        comments: [
-          { user: "@claire_cinema", text: "Eles simplesmente exalam estética de filme europeu. Zero forçação de barra." },
-          { user: "@milanoinsider", text: "Vi os dois saindo de um restaurante discreto perto do lago no mês passado. Super tranquilos." }
-        ]
-      },
-      campanha: {
-        category: "Moda & Campanhas",
-        title: "Valerie Milinković-Madec rouba a cena na campanha festiva I.AM.GIA x GUESS",
-        standfirst: "A colaboração de Natal reúne estética festiva, contraste de texturas e poses de alto impacto — colocando Valerie no centro das conversas de moda.",
-        image: "valerie-natal-2.jpg",
-        gallery: [
-          "valerie-natal-1.jpg",
-          "valerie-natal-2.jpg",
-          "valerie-natal-3.jpg",
-          "valerie-natal-4.jpg"
-        ],
-        body: [
-          "A parceria festiva entre I.AM.GIA e GUESS ganhou presença marcante com Valerie Milinković-Madec. Divulgada nesta temporada, a campanha aposta em fundo claro de estúdio contrastado por adereços natalinos exagerados e looks de festa.",
-          "Entre os destaques do editorial, Valerie surge em um trono dourado e vermelho cercada por caixas de presente, além de posar com vestido vermelho e adereços festivos e em um look preto com luzes coloridas.",
-          "De acordo com observadores do setor de moda, as peças de festa exibidas no ensaio já figuram entre os itens mais procurados da coleção de fim de ano."
-        ],
-        comments: [
-          { user: "@fashionarchive", text: "A direção de arte desse ensaio ficou impecável. A foto no trono é puro impacto." },
-          { user: "@sofiastyle", text: "O look preto com as luzes de Natal ficou super marcante." }
-        ]
-      },
-      vazamento: {
-        category: "Exclusivo • Flagra",
-        title: "Fotos vazadas mostram o filho de Tristan Hawthorne em viagem reservada com a mãe",
-        standfirst: "Registros feitos sem autorização durante um deslocamento reacenderam a discussão sobre limites de exposição para filhos de celebridades.",
-        image: "",
-        body: [
-          "Uma sequência de imagens compartilhada inicialmente em um espaço restrito e replicada em páginas de celebridades mostrou o pequeno Charles durante uma viagem ao lado da mãe.",
-          "Apesar da repercussão rápida nas redes, fãs e comentaristas destacaram a necessidade de respeitar a privacidade da criança e a postura reservada que Tristan mantém em relação à família.",
-          "Fontes próximas indicam que Tristan e a mãe de Charles mantêm uma relação madura e alinhada quanto à proteção da rotina do menino fora dos holofotes."
-        ],
-        comments: [
-          { user: "@elenavogue", text: "O Tristan sempre protegeu o filho da exposição gratuita. Que respeitem o espaço deles." },
-          { user: "@hollywoodwatch", text: "Mesmo com agendas cheias, a presença da família continua sendo prioridade." }
-        ]
-      },
-      edits: {
-        category: "Redes & Fãs",
-        title: "Fandom em ebulição: edits de Tristan e Valerie ultrapassam milhões de visualizações no TikTok",
-        standfirst: "Montagens criativas unindo cenas de atuação, bastidores e editoriais de moda transformaram o casal em fenômeno visual nas redes.",
-        image: "edits-casal.jpg",
-        body: [
-          "Desde que os rumores e confirmações sobre o noivado ganharam força, criadores de conteúdo e fã-clubes passaram a produzir dezenas de edits diários reunindo Tristan Hawthorne e Valerie Milinković-Madec.",
-          "No TikTok e no Instagram, as montagens mais compartilhadas combinam trilhas atmosféricas, cortes rápidos e contrastes entre o universo cinematográfico de Tristan e os editoriais de moda de Valerie.",
-          "A raridade de aparições conjuntas amplifica o engajamento: cada novo frame ou referência compartilhada pelos fãs rapidamente alcança milhões de visualizações."
-        ],
-        comments: [
-          { user: "@tristanedits", text: "Os edits deles com trilha indie estão dominando meu feed inteiro essa semana." },
-          { user: "@luiza_m", text: "A estética dos dois juntos funciona muito bem tanto em foto quanto em vídeo." }
-        ]
-      },
-      croacia: {
-        category: "Bastidores • Cinema & Vida Pessoal",
-        title: "Tristan Hawthorne recusou dois roteiros para priorizar vida fora dos EUA com Valerie e o filho?",
-        standfirst: "Movimentações nos bastidores indicam escolhas mais seletivas de agenda e maior proximidade com a rotina europeia.",
-        image: "tristan-pb.jpg",
-        body: [
-          "Relatos de bastidores apontam que Tristan Hawthorne teria declinado dois projetos com cronogramas longos nos Estados Unidos para evitar longos períodos de afastamento.",
-          "A leitura de quem acompanha a carreira do ator é que ele busca maior equilíbrio entre trabalhos autorais bem delimitados e a vida pessoal ao lado de Valerie e de Charles.",
-          "Em vez de desacelerar de vez, a estratégia sugere um filtro mais rigoroso sobre onde e por quanto tempo gravar."
-        ],
-        comments: [
-          { user: "@cinephile_br", text: "Quando ele escolhe projetos com calma e critério, o resultado em cena costuma ser ótimo." },
-          { user: "@adriatic_breeze", text: "Priorizar a família e ter uma rotina mais estável faz todo sentido." }
-        ]
+    (function () {
+      const articles = {
+        noivado: {
+          category: "Exclusivo • Capa",
+          title: "Aliança discreta e mudança de rota: os bastidores reais do noivado de Tristan Hawthorne e Valerie Milinković-Madec",
+          standfirst: "Sem comunicado ensaiado de assessoria e longe do circuito tradicional de Beverly Hills, o ator e a modelo oficializaram o compromisso em clima reservado.",
+          image: "tristan-pb.jpg",
+          body: [
+            "Quem acompanha a trajetória de Tristan Hawthorne sabe que o ator sempre tratou a própria intimidade como território inegociável. Ainda assim, a confirmação do noivado com a modelo Valerie Milinković-Madec pegou até veteranos da imprensa de entretenimento de surpresa pela discrição.",
+            "Segundo fontes ligadas ao círculo íntimo do casal, o pedido ocorreu durante uma passagem tranquila pelo norte da Itália, longe de eventos patrocinados ou fotógrafos credenciados. Pessoas próximas descrevem o momento como íntimo e planejado nos mínimos detalhes.",
+            "Nos bastidores da indústria, comenta-se que o relacionamento reorganizou as prioridades de Tristan. Antes associado a sequências intensas de filmagens longe de casa, o ator agora equilibra escolhas de elenco com a rotina ao lado de Valerie e do filho, Charles."
+          ],
+          comments: [
+            { user: "@claire_cinema", text: "Eles simplesmente exalam estética de filme europeu. Zero forçação de barra." },
+            { user: "@milanoinsider", text: "Vi os dois saindo de um restaurante discreto perto do lago no mês passado. Super tranquilos." }
+          ]
+        },
+        campanha: {
+          category: "Moda & Campanhas",
+          title: "Valerie Milinković-Madec rouba a cena na campanha festiva I.AM.GIA x GUESS",
+          standfirst: "A colaboração de Natal reúne estética festiva, contraste de texturas e poses de alto impacto — colocando Valerie no centro das conversas de moda.",
+          image: "valerie-natal-2.jpg",
+          gallery: [
+            "valerie-natal-1.jpg",
+            "valerie-natal-2.jpg",
+            "valerie-natal-3.jpg",
+            "valerie-natal-4.jpg"
+          ],
+          body: [
+            "A parceria festiva entre I.AM.GIA e GUESS ganhou presença marcante com Valerie Milinković-Madec. Divulgada nesta temporada, a campanha aposta em fundo claro de estúdio contrastado por adereços natalinos exagerados e looks de festa.",
+            "Entre os destaques do editorial, Valerie surge em um trono dourado e vermelho cercada por caixas de presente, além de posar com vestido vermelho e adereços festivos e em um look preto com luzes coloridas.",
+            "De acordo com observadores do setor de moda, as peças de festa exibidas no ensaio já figuram entre os itens mais procurados da coleção de fim de ano."
+          ],
+          comments: [
+            { user: "@fashionarchive", text: "A direção de arte desse ensaio ficou impecável. A foto no trono é puro impacto." },
+            { user: "@sofiastyle", text: "O look preto com as luzes de Natal ficou super marcante." }
+          ]
+        },
+        vazamento: {
+          category: "Exclusivo • Flagra",
+          title: "Fotos vazadas mostram o filho de Tristan Hawthorne em viagem reservada com a mãe",
+          standfirst: "Registros feitos sem autorização durante um deslocamento reacenderam a discussão sobre limites de exposição para filhos de celebridades.",
+          image: "",
+          body: [
+            "Uma sequência de imagens compartilhada inicialmente em um espaço restrito e replicada em páginas de celebridades mostrou o pequeno Charles durante uma viagem ao lado da mãe.",
+            "Apesar da repercussão rápida nas redes, fãs e comentaristas destacaram a necessidade de respeitar a privacidade da criança e a postura reservada que Tristan mantém em relação à família.",
+            "Fontes próximas indicam que Tristan e a mãe de Charles mantêm uma relação madura e alinhada quanto à proteção da rotina do menino fora dos holofotes."
+          ],
+          comments: [
+            { user: "@elenavogue", text: "O Tristan sempre protegeu o filho da exposição gratuita. Que respeitem o espaço deles." },
+            { user: "@hollywoodwatch", text: "Mesmo com agendas cheias, a presença da família continua sendo prioridade." }
+          ]
+        },
+        edits: {
+          category: "Redes & Fãs",
+          title: "Fandom em ebulição: edits de Tristan e Valerie ultrapassam milhões de visualizações no TikTok",
+          standfirst: "Montagens criativas unindo cenas de atuação, bastidores e editoriais de moda transformaram o casal em fenômeno visual nas redes.",
+          image: "casal-edits.jpg",
+          body: [
+            "Desde que os rumores e confirmações sobre o noivado ganharam força, criadores de conteúdo e fã-clubes passaram a produzir dezenas de edits diários reunindo Tristan Hawthorne e Valerie Milinković-Madec.",
+            "No TikTok e no Instagram, as montagens mais compartilhadas combinam trilhas atmosféricas, cortes rápidos e contrastes entre o universo cinematográfico de Tristan e os editoriais de moda de Valerie.",
+            "A raridade de aparições conjuntas amplifica o engajamento: cada novo frame ou referência compartilhada pelos fãs rapidamente alcança milhões de visualizações."
+          ],
+          comments: [
+            { user: "@tristanedits", text: "Os edits deles com trilha indie estão dominando meu feed inteiro essa semana." },
+            { user: "@luiza_m", text: "A estética dos dois juntos funciona muito bem tanto em foto quanto em vídeo." }
+          ]
+        },
+        croacia: {
+          category: "Bastidores • Cinema & Vida Pessoal",
+          title: "Tristan Hawthorne recusou dois roteiros para priorizar vida fora dos EUA com Valerie e o filho?",
+          standfirst: "Movimentações nos bastidores indicam escolhas mais seletivas de agenda e maior proximidade com a rotina europeia.",
+          image: "tristan-pb.jpg",
+          body: [
+            "Relatos de bastidores apontam que Tristan Hawthorne teria declinado dois projetos com cronogramas longos nos Estados Unidos para evitar longos períodos de afastamento.",
+            "A leitura de quem acompanha a carreira do ator é que ele busca maior equilíbrio entre trabalhos autorais bem delimitados e a vida pessoal ao lado de Valerie e de Charles.",
+            "Em vez de desacelerar de vez, a estratégia sugere um filtro mais rigoroso sobre onde e por quanto tempo gravar."
+          ],
+          comments: [
+            { user: "@cinephile_br", text: "Quando ele escolhe projetos com calma e critério, o resultado em cena costuma ser ótimo." },
+            { user: "@adriatic_breeze", text: "Priorizar a família e ter uma rotina mais estável faz todo sentido." }
+          ]
+        }
+      };
+
+      function buildArticleHTML(data, headlineId) {
+        let galleryHtml = "";
+        if (data.gallery && data.gallery.length > 0) {
+          galleryHtml =
+            '<div class="campaign-grid">' +
+            data.gallery
+              .map(function (img) {
+                return '<img src="' + img + '" alt="Foto da campanha I.AM.GIA x GUESS" />';
+              })
+              .join("") +
+            "</div>";
+        }
+
+        let mainImageHtml = "";
+        if (data.image && (!data.gallery || data.gallery.length === 0)) {
+          mainImageHtml = '<img class="article-feature-img" src="' + data.image + '" alt="' + data.title + '" />';
+        }
+
+        const bodyHtml = data.body
+          .map(function (p) {
+            return "<p>" + p + "</p>";
+          })
+          .join("");
+
+        const commentsHtml = data.comments
+          .map(function (c) {
+            return (
+              '<div class="reader-comment">' +
+              '<div class="reader-handle">' + c.user + "</div>" +
+              '<div class="reader-text">' + c.text + "</div>" +
+              "</div>"
+            );
+          })
+          .join("");
+
+        return (
+          '<h1 class="article-full-title" id="' + headlineId + '">' + data.title + "</h1>" +
+          '<p class="article-standfirst">' + data.standfirst + "</p>" +
+          mainImageHtml +
+          galleryHtml +
+          '<div class="article-prose">' + bodyHtml + "</div>" +
+          '<div class="reader-notes">' +
+          "<h3>Comentários dos Leitores (" + data.comments.length + ")</h3>" +
+          commentsHtml +
+          "</div>"
+        );
       }
-    };
 
-    function openArticle(id) {
-      const data = articles[id];
-      if (!data) return;
+      const modal = document.getElementById("articleModal");
+      const modalCategory = document.getElementById("modalCategory");
+      const modalContent = document.getElementById("modalContent");
+      const closeModalBtn = document.getElementById("closeModalBtn");
 
-      document.getElementById("modalCategory").textContent = data.category;
+      const inlineReader = document.getElementById("inlineReader");
+      const inlineCategory = document.getElementById("inlineCategory");
+      const inlineContent = document.getElementById("inlineContent");
+      const closeInlineBtn = document.getElementById("closeInlineBtn");
 
-      let galleryHtml = "";
-      if (data.gallery && data.gallery.length > 0) {
-        galleryHtml = `
-          <div class="campaign-grid">
-            ${data.gallery.map(img => `<img src="${img}" alt="Foto da campanha I.AM.GIA x GUESS" />`).join("")}
-          </div>
-        `;
+      function openArticle(id) {
+        const data = articles[id];
+        if (!data) return;
+
+        // Preenche leitor inline na página
+        inlineCategory.textContent = data.category;
+        inlineContent.innerHTML = buildArticleHTML(data, "inlineHeadline");
+        inlineReader.classList.add("active");
+
+        // Preenche modal
+        modalCategory.textContent = data.category;
+        modalContent.innerHTML = buildArticleHTML(data, "modalHeadline");
+        modal.classList.add("open");
+        modal.scrollTop = 0;
+        document.body.style.overflow = "hidden";
       }
 
-      let mainImageHtml = "";
-      if (data.image && !data.gallery) {
-        mainImageHtml = `<img class="modal-feature-img" src="${data.image}" alt="${data.title}" />`;
+      function closeModal() {
+        modal.classList.remove("open");
+        document.body.style.overflow = "";
       }
 
-      const bodyHtml = data.body.map(p => `<p>${p}</p>`).join("");
-      const commentsHtml = data.comments.map(c => `
-        <div class="reader-comment">
-          <div class="reader-handle">${c.user}</div>
-          <div class="reader-text">${c.text}</div>
-        </div>
-      `).join("");
-
-      document.getElementById("modalContent").innerHTML = `
-        <h1 class="modal-headline">${data.title}</h1>
-        <p class="modal-standfirst">${data.standfirst}</p>
-        ${mainImageHtml}
-        ${galleryHtml}
-        <div class="modal-prose">${bodyHtml}</div>
-        <div class="reader-notes">
-          <h3>Comentários dos Leitores (${data.comments.length})</h3>
-          ${commentsHtml}
-        </div>
-      `;
-
-      document.getElementById("articleModal").classList.add("open");
-      document.body.style.overflow = "hidden";
-    }
-
-    function closeModal() {
-      document.getElementById("articleModal").classList.remove("open");
-      document.body.style.overflow = "";
-    }
-
-    function closeModalOnBg(event) {
-      if (event.target.id === "articleModal") {
-        closeModal();
+      function closeInline() {
+        inlineReader.classList.remove("active");
       }
-    }
 
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") {
-        closeModal();
-      }
-    });
-
-    const filterBtns = document.querySelectorAll(".nav-btn");
-    const cards = document.querySelectorAll(".story-card");
-
-    filterBtns.forEach(btn => {
-      btn.addEventListener("click", () => {
-        filterBtns.forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-
-        const filter = btn.getAttribute("data-filter");
-        cards.forEach(card => {
-          if (filter === "all" || card.getAttribute("data-category") === filter) {
-            card.style.display = "flex";
-          } else {
-            card.style.display = "none";
-          }
+      document.querySelectorAll(".open-article-btn").forEach(function (btn) {
+        btn.addEventListener("click", function (event) {
+          event.preventDefault();
+          event.stopPropagation();
+          const id = btn.getAttribute("data-article");
+          openArticle(id);
         });
       });
-    });
+
+      closeModalBtn.addEventListener("click", closeModal);
+      closeInlineBtn.addEventListener("click", closeInline);
+
+      modal.addEventListener("click", function (event) {
+        if (event.target === modal) {
+          closeModal();
+        }
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+          closeModal();
+        }
+      });
+
+      const filterBtns = document.querySelectorAll(".nav-btn");
+      const cards = document.querySelectorAll(".story-card");
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          filterBtns.forEach(function (b) {
+            b.classList.remove("active");
+          });
+          btn.classList.add("active");
+
+          const filter = btn.getAttribute("data-filter");
+          cards.forEach(function (card) {
+            if (filter === "all" || card.getAttribute("data-category") === filter) {
+              card.style.display = "flex";
+            } else {
+              card.style.display = "none";
+            }
+          });
+        });
+      });
+    })();
   </script>
 </body>
 </html>
